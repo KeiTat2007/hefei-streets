@@ -1,0 +1,11 @@
+.godot/
+__pycache__/
+*.pyc
+art_src/
+builds/
+backup/
+reports/
+tools/engine/
+clip_in.pkl
+_ckpt/
+_dev_run.exe
