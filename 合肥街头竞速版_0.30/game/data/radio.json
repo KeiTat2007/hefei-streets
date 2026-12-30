@@ -1,0 +1,210 @@
+[
+ {
+  "id": "dian",
+  "name": "电流 FM",
+  "tag": "电子、欧陆节拍",
+  "color": "#42c7d6",
+  "tracks": [
+   {
+    "f": "e1.ogg",
+    "title": "Neon Sign Circuit (Remake)",
+    "author": "MintoDog",
+    "len": 99.3,
+    "page": "https://opengameart.org/content/neon-sign-circuit-remake",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "e2.ogg",
+    "title": "Fever Stadium",
+    "author": "MintoDog",
+    "len": 85.8,
+    "page": "https://opengameart.org/content/fever-stadium",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "e3.ogg",
+    "title": "Pure Raceway",
+    "author": "MintoDog",
+    "len": 96.0,
+    "page": "https://opengameart.org/content/pure-raceway",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "e4.ogg",
+    "title": "Liquid Flame",
+    "author": "Of Far Different Nature",
+    "len": 219.9,
+    "page": "https://opengameart.org/content/liquid-flame",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "e5.ogg",
+    "title": "Bouncer",
+    "author": "Of Far Different Nature",
+    "len": 93.8,
+    "page": "https://opengameart.org/content/bouncer-0",
+    "license": "CC0 1.0"
+   }
+  ]
+ },
+ {
+  "id": "neon",
+  "name": "霓虹夜航",
+  "tag": "合成器复古",
+  "color": "#e065c8",
+  "tracks": [
+   {
+    "f": "w1.ogg",
+    "title": "Midnight Drive",
+    "author": "congusbongus",
+    "len": 203.6,
+    "page": "https://opengameart.org/content/midnight-drive",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "w2.ogg",
+    "title": "Ganymede",
+    "author": "congusbongus",
+    "len": 183.2,
+    "page": "https://opengameart.org/content/ganymede",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "w3.ogg",
+    "title": "Space City",
+    "author": "MintoDog",
+    "len": 116.9,
+    "page": "https://opengameart.org/content/space-city",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "w4.ogg",
+    "title": "Slampe",
+    "author": "Fupi",
+    "len": 154.4,
+    "page": "https://opengameart.org/content/slampe-synthwave-house",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "w5.ogg",
+    "title": "Long Road",
+    "author": "oglsdl",
+    "len": 205.4,
+    "page": "https://opengameart.org/content/long-road",
+    "license": "CC0 1.0"
+   }
+  ]
+ },
+ {
+  "id": "tie",
+  "name": "铁皮摇滚",
+  "tag": "摇滚、金属",
+  "color": "#f2603a",
+  "tracks": [
+   {
+    "f": "r1.ogg",
+    "title": "Hot Roadway (Remake)",
+    "author": "MintoDog",
+    "len": 120.0,
+    "page": "https://opengameart.org/content/hot-roadway-remake",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "r2.ogg",
+    "title": "Steel Commander",
+    "author": "vitalezzz",
+    "len": 134.6,
+    "page": "https://opengameart.org/content/steel-commander",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "r3.ogg",
+    "title": "Devoted Guard",
+    "author": "vitalezzz",
+    "len": 181.8,
+    "page": "https://opengameart.org/content/devoted-guard",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "r4.ogg",
+    "title": "Silver Bullet",
+    "author": "vitalezzz",
+    "len": 215.5,
+    "page": "https://opengameart.org/content/silver-bullet",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "r5.ogg",
+    "title": "Action Track",
+    "author": "LushoGames",
+    "len": 138.9,
+    "page": "https://opengameart.org/content/action-track",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "r6.ogg",
+    "title": "Plomo",
+    "author": "LushoGames",
+    "len": 178.6,
+    "page": "https://opengameart.org/content/plomo",
+    "license": "CC0 1.0"
+   }
+  ]
+ },
+ {
+  "id": "man",
+  "name": "慢巷电台",
+  "tag": "嘻哈、轻松",
+  "color": "#8fc46a",
+  "tracks": [
+   {
+    "f": "h1.ogg",
+    "title": "Lofi Hip Hop",
+    "author": "omfgdude",
+    "len": 147.2,
+    "page": "https://opengameart.org/content/lofi-hip-hop",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "h2.ogg",
+    "title": "Since 2 A.M.",
+    "author": "TAD",
+    "len": 253.9,
+    "page": "https://opengameart.org/content/since-2-am",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "h3.ogg",
+    "title": "A cup of tea",
+    "author": "TAD",
+    "len": 168.4,
+    "page": "https://opengameart.org/content/lofi-compilation",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "h4.ogg",
+    "title": "Bartender",
+    "author": "TAD",
+    "len": 245.8,
+    "page": "https://opengameart.org/content/lofi-compilation",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "h5.ogg",
+    "title": "Piano Hip Hop Tune",
+    "author": "Rami99",
+    "len": 87.5,
+    "page": "https://opengameart.org/content/piano-hip-hop-tune",
+    "license": "CC0 1.0"
+   },
+   {
+    "f": "h6.ogg",
+    "title": "Midnight Cruiser",
+    "author": "Zane Little Music",
+    "len": 144.4,
+    "page": "https://opengameart.org/content/midnight-cruiser",
+    "license": "CC0 1.0"
+   }
+  ]
+ }
+]
